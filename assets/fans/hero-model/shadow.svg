@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200">
+  <!-- Sombra de apoyo generica -->
+  <defs><radialGradient id="s" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="rgba(30,25,18,0.25)"/><stop offset="1" stop-color="rgba(30,25,18,0)"/>
+  </radialGradient></defs>
+  <ellipse cx="500" cy="100" rx="430" ry="48" fill="url(#s)"/>
+</svg>
