@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "deploy": "DEPLOY_BASE=/norte-abanicos-configurator/ npm run build && gh-pages -d dist"
+    "deploy": "DEPLOY_BASE=/norte-abanicos-configurator/ npm run build && gh-pages -d dist",
+    "preview:pages": "DEPLOY_BASE=/norte-abanicos-configurator/ vite preview"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.0",
